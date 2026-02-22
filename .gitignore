@@ -9,3 +9,6 @@ renv/
 
 # Ignore testing stuff
 test_results/
+
+# Ignore .lintr
+.lintr

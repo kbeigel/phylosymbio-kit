@@ -1,0 +1,11 @@
+# Ignore input files
+input/
+
+# Ignore output files
+output/
+
+# Ignore renv
+renv/
+
+# Ignore testing stuff
+test_results/

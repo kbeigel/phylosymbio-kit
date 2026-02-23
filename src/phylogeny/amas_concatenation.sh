@@ -22,7 +22,7 @@ LOGDIR=${OUTDIR}/logs/
 mkdir -p ${OUTDIR}
 mkdir -p ${LOGDIR}
 
-python3 src/amas_concat.py \
+python3 src/phylogeny/amas_concat.py \
   ${INDIR} \
   ${OUTDIR} \
   ${OUTFILE} \

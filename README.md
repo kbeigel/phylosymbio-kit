@@ -48,3 +48,13 @@ bash src/run.sh \
     -o Sericomyrmex_parvulus_voucher_USNM_JSC051026-01-LS12
 ```
 
+### VERSION 
+This version has JNS160525-1, JNS160525-3 and KK160530-3 removed.
+```bash
+bash src/run.sh \
+    -i input/TaTpTsMtTi_with_Sericomyrmex/Alignment_v3 \
+    -r TaTpTsMtTi__Sericomyrmex_outgroup__MEGA11_ClustalW_alignment__Ef1a_LWR_Wg_concat \
+    -v v3 \
+    -o Sericomyrmex_parvulus_voucher_USNM_JSC051026-01-LS12
+```
+

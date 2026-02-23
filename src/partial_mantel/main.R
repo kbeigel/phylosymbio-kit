@@ -237,7 +237,6 @@ run_all_partial_mantels(
   matrices = matrix_list,
   matrix_names = names(matrix_list),
   mantel_method = 'pearson',
-  permutations = 9999,
   output_dir = paste0('output/', opts$version, '/mantel/', project_name)
 )
 # ---------------------------------------------------------------------------

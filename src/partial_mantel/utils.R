@@ -23,7 +23,6 @@ run_all_partial_mantels = function(
     matrices, 
     matrix_names = names(matrices),
     mantel_method = "pearson",
-    permutations = 999,
     output_dir = "output_partial_mantel"
 ) {
     
@@ -82,7 +81,7 @@ run_all_partial_mantels = function(
     # 1. Regular Mantel (no control)
     log_message(sprintf("Running Mantel for: %s vs. %s", response, predictor), level = "INFO")
 
-    mantel_res = mantel(mat1, mat2, method = mantel_method, permutations = permutations)
+    mantel_res = mantel(mat1, mat2, method = mantel_method, permutations = 999)
     file1 = generate_filename(response, predictor)
     capture.output(mantel_res, file = file1)
       
@@ -96,7 +95,7 @@ run_all_partial_mantels = function(
              
       log_message(sprintf("Running partial Mantel for: %s vs. %s with %s", response, predictor, controlled_name), level = "INFO")
       
-      partial_res = mantel.partial(mat1, mat2, mat_control, method = mantel_method, permutations = permutations)
+      partial_res = mantel.partial(mat1, mat2, mat_control, method = mantel_method, permutations = 999)
       file2 = generate_filename(response, predictor, controlled_name)
       capture.output(partial_res, file = file2)
     }

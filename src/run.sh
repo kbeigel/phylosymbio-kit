@@ -13,23 +13,26 @@ while getopts "i:r:v:o:" opt; do
     esac
 done
 
-bash src/amas_concatenation.sh \
-    -i "$input_dir" \
-    -r "$results_name" \
-    -v "$version"
+# bash src/phylogeny/amas_concatenation.sh \
+#     -i "$input_dir" \
+#     -r "$results_name" \
+#     -v "$version"
 
-# bash src/iqtree2_max_likelihood.sh \
+# bash src/phylogeny/iqtree2_max_likelihood.sh \
 #     -r "$results_name" \
 #     -v "$version" \
 #     -o "$outgroup"
 
-bash src/run_modeltest.sh \
-    -i "$input_dir" \
-    -r "$results_name" \
-    -v "$version"
+# bash src/phylogeny/run_modeltest.sh \
+#     -i "$input_dir" \
+#     -r "$results_name" \
+#     -v "$version"
 
-bash src/run_raxml.sh \
-    -i "$input_dir" \
-    -r "$results_name" \
-    -v "$version" \
-    -o "$outgroup"
+# bash src/phylogeny/run_raxml.sh \
+#     -i "$input_dir" \
+#     -r "$results_name" \
+#     -v "$version" \
+#     -o "$outgroup"
+
+bash src/run_phylosymbiosis.sh \
+    -v "$version"

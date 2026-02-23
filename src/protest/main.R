@@ -20,45 +20,6 @@
 # ============================================================================
 
 
-# # Project configs
-# # ---------------------------------------------------------------------------
-# project_name = ''
-# host_name = ''
-# microbiome_name = ''
-# # ---------------------------------------------------------------------------
-
-# # Input files
-# # ---------------------------------------------------------------------------
-# # RAxML best ML tree with support values
-# opts$tree_file = paste0(
-#   'output/v2/raxml-ng/',
-#   'TaTpTsMtTi__Sericomyrmex_outgroup__MEGA11_ClustalW_alignment__Ef1a_LWR_Wg_concat_v2',
-#   '.raxml.support'
-# )
-
-# # icrobiome table
-# microbiome_file = paste0(
-#   'input/Microbiome/',
-#   'five species rarefied to 1280/five1280-distance-matrix.tsv'
-# )
-
-# ## TEXT FILE WITH COLUMNS SPECIFYING NAMES AND METADATA:
-# # 1. colony ID, 2. host species, 3. host code, 4. microbiome code
-# mapping_file = paste0(
-#   'input/metadata/', 
-#   '5spp_mapping_ambiome.txt'
-# )
-
-# # Taxa to drop from the ant tree
-# ant_opts$taxa_exclusion_file = paste0(
-#   'input/metadata/antDNA_fungusMicrobiome__taxa_exclusions.txt'
-# )
-
-# outgroup = paste0(
-#   'Sericomyrmex_parvulus_voucher_USNM_JSC051026-01-LS12'
-# )
-# # ---------------------------------------------------------------------------
-
 suppressPackageStartupMessages(library('optparse'))
 
 option_list = list(
@@ -227,6 +188,14 @@ data_key = mapping %>%
 # Clean up microbiome table
 # ---------------------------------------------------------------------------
 mbiome_dist = microbiome[data_key$CODE_MBIOME, data_key$CODE_MBIOME]
+
+write.table(
+  x = mbiome_dist,
+  file = paste0(outfile_base, "__microbiome_distances.txt"),
+  quote = FALSE,
+  sep = "\t",
+  col.names = NA
+)
 # ---------------------------------------------------------------------------
 
 # Match codes on tree with mbiome codes, make ant tree names == mb_ID

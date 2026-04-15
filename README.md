@@ -48,7 +48,7 @@ bash src/run.sh \
     -o Sericomyrmex_parvulus_voucher_USNM_JSC051026-01-LS12
 ```
 
-### VERSION 
+### VERSION 3
 This version has JNS160525-1, JNS160525-3 and KK160530-3 removed.
 ```bash
 bash src/run.sh \

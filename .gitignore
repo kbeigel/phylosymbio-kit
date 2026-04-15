@@ -12,3 +12,6 @@ test_results/
 
 # Ignore .lintr
 .lintr
+
+# Ignore specific analysis info
+ANALYSIS.md

@@ -33,28 +33,13 @@ bash src/setup/topo_congruence_setup.sh
 ```
 ---
 
-## Analysis
+## Example
 
-### VERSION 1
-Version 1 was testing and had incomplete results.
-
-### VERSION 2
-This version has JNS160525-1 and JNS160525-3 removed.
 ```bash
 bash src/run.sh \
-    -i input/TaTpTsMtTi_with_Sericomyrmex/Alignment_v2 \
-    -r TaTpTsMtTi__Sericomyrmex_outgroup__MEGA11_ClustalW_alignment__Ef1a_LWR_Wg_concat \
-    -v v2 \
-    -o Sericomyrmex_parvulus_voucher_USNM_JSC051026-01-LS12
-```
-
-### VERSION 3
-This version has JNS160525-1, JNS160525-3 and KK160530-3 removed.
-```bash
-bash src/run.sh \
-    -i input/TaTpTsMtTi_with_Sericomyrmex/Alignment_v3 \
-    -r TaTpTsMtTi__Sericomyrmex_outgroup__MEGA11_ClustalW_alignment__Ef1a_LWR_Wg_concat \
-    -v v3 \
-    -o Sericomyrmex_parvulus_voucher_USNM_JSC051026-01-LS12
+    -i input/MultiSpecies_MultiGene_with_OutgroupName/Alignment \
+    -r MultiSpecies_MultiGene_Alginment \
+    -v v0 \
+    -o OutgroupName
 ```
 
